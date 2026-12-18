@@ -6,27 +6,27 @@
 
 在同一个窗口里与模型对话、编辑项目文件、查看子任务和设备状态。
 
-**[下载 macOS 版](https://github.com/gugugaga1010/Wee-Harness-Releases/releases/download/v0.1.26/Wee-Harness-0.1.26-macOS-arm64.zip)**　 · 　**[下载 Windows 版](https://github.com/gugugaga1010/Wee-Harness-Releases/releases/download/v0.1.26/Wee-Harness-0.1.26-Windows-x64-Setup.exe)**
+**[下载 macOS 版](https://github.com/gugugaga1010/Wee-Harness-Releases/releases/download/v1.0.0/Wee-Harness-1.0.0-macOS-arm64.zip)**　 · 　**[下载 Windows 版](https://github.com/gugugaga1010/Wee-Harness-Releases/releases/download/v1.0.0/Wee-Harness-1.0.0-Windows-x64-Setup.exe)**
 
-[版本说明](https://github.com/gugugaga1010/Wee-Harness-Releases/releases/tag/v0.1.26)　 · 　[所有版本](https://github.com/gugugaga1010/Wee-Harness-Releases/releases)　 · 　[问题反馈](https://github.com/gugugaga1010/Wee-Harness-Releases/issues)
+[版本说明](https://github.com/gugugaga1010/Wee-Harness-Releases/releases/tag/v1.0.0)　 · 　[所有版本](https://github.com/gugugaga1010/Wee-Harness-Releases/releases)　 · 　[问题反馈](https://github.com/gugugaga1010/Wee-Harness-Releases/issues)
 
 </div>
 
-## 下载 0.1.26 公开测试版
+## 下载 1.0.0 正式版
 
 | 系统 | 安装包 | 安装方式 |
 | --- | --- | --- |
-| macOS 26 及以上 · Apple Silicon | [ZIP · 约 68 MiB](https://github.com/gugugaga1010/Wee-Harness-Releases/releases/download/v0.1.26/Wee-Harness-0.1.26-macOS-arm64.zip) | 解压后将 Wee Harness 拖入「应用程序」 |
-| Windows 11 · x64 | [Setup.exe · 约 45 MiB](https://github.com/gugugaga1010/Wee-Harness-Releases/releases/download/v0.1.26/Wee-Harness-0.1.26-Windows-x64-Setup.exe) | 运行安装程序，完成后从开始菜单打开。需要 Microsoft Edge WebView2 Runtime |
+| macOS 26 及以上 · Apple Silicon | [ZIP · 约 68 MiB](https://github.com/gugugaga1010/Wee-Harness-Releases/releases/download/v1.0.0/Wee-Harness-1.0.0-macOS-arm64.zip) | 解压后将 Wee Harness 拖入「应用程序」 |
+| Windows 11 · x64 | [Setup.exe · 约 45 MiB](https://github.com/gugugaga1010/Wee-Harness-Releases/releases/download/v1.0.0/Wee-Harness-1.0.0-Windows-x64-Setup.exe) | 运行安装程序，完成后从开始菜单打开。需要 Microsoft Edge WebView2 Runtime |
 
-> 当前为测试版。macOS 使用本地签名，未经 Apple 公证。Windows 安装程序未使用发布者证书签名，尚未在 Windows 实机验证。系统可能提示无法验证开发者。
+> macOS 使用本地签名，未经 Apple 公证。Windows 安装程序未使用发布者证书签名，尚未在 Windows 实机验证。系统可能提示无法验证开发者。
 >
 > 本仓库仅提供桌面版下载和更新说明。Releases 中的 **Source code** 是此发布仓库的快照，不含桌面应用。
 
 <details>
 <summary>如何校验下载的文件？</summary>
 
-将 [SHA256SUMS.txt](https://github.com/gugugaga1010/Wee-Harness-Releases/releases/download/v0.1.26/SHA256SUMS.txt) 与安装包放到同一目录，在该目录打开终端。
+将 [SHA256SUMS.txt](https://github.com/gugugaga1010/Wee-Harness-Releases/releases/download/v1.0.0/SHA256SUMS.txt) 与安装包放到同一目录，在该目录打开终端。
 
 **macOS**
 
@@ -37,7 +37,7 @@ grep 'macOS-arm64.zip$' SHA256SUMS.txt | shasum -a 256 -c -
 **Windows PowerShell**
 
 ```powershell
-$file = 'Wee-Harness-0.1.26-Windows-x64-Setup.exe'
+$file = 'Wee-Harness-1.0.0-Windows-x64-Setup.exe'
 $hash = (Get-FileHash $file -Algorithm SHA256).Hash
 (Get-Content .\SHA256SUMS.txt) -contains "$hash  $file"
 ```
@@ -60,7 +60,8 @@ macOS 应显示 `OK`，Windows 应显示 `True`。如果结果不符，请勿运
 | 文件与变更 | 在多个文件之间切换，编辑代码、查看改动、预览图片和 Markdown |
 | Agents · 子智能体 | 查看已加载会话记录里的任务分派、执行状态和结果。当前为只读视图 |
 | 设置 → MCP | 添加本地或远程工具服务，查看授权状态和工具列表 |
-| 设备 Hub | 查看已接入的设备和状态，也可以从模拟设备开始体验 |
+| 设备 Hub | 选择本会话使用的设备，查看实时电量、激光扫描和离线设备的最后一帧 |
+| 学习中心 | 按工作区查看复盘建议，确认并启用可复用的技能 |
 
 ## 反馈问题
 
